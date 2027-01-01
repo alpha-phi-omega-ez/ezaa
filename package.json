@@ -9,12 +9,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13"
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.4"
   },
   "devDependencies": {
     "@igor.dvlpr/astro-post-excerpt": "4.1.1-alpha.0",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   }
 }
